@@ -22,7 +22,7 @@ module.exports = {
     interaction.client.commands.map((cmd) => {
       rawInfo.push({
         folder: cmd.folder,
-        cmd: cmd.cmd,
+        cmd,
       });
     });
 
