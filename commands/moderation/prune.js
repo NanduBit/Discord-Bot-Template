@@ -24,7 +24,7 @@ module.exports = {
     if (amount <= 1 || amount >= 100) {
       return interaction.reply({
         content: "You can only delete between 1 and 100 messages.",
-        empheral: true,
+        ephemeral: true,
       });
     }
 
@@ -43,7 +43,7 @@ module.exports = {
         console.error(error);
         interaction.reply({
           content: "There was an error while deleting messages.",
-          empheral: true,
+          ephemeral: true,
         });
       });
     return;

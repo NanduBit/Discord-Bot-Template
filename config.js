@@ -4,6 +4,7 @@ module.exports = {
   TOKEN: process.env.TOKEN,
   DB_URI: process.env.DB_URI,
   port: process.env.PORT,
+  prefix: process.env.PREFIX || "!",
   help_category_icon: {
     fun: "😃",
     moderation: "⚒️",

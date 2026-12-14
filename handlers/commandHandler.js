@@ -25,8 +25,8 @@ module.exports = {
             );
             continue;
           }
-          const properties = { folder, cmd };
-          client.commands.set(cmd.data.name, properties);
+          cmd.folder = folder;
+          client.commands.set(cmd.data.name, cmd);
         } else {
           console.warn(
             `[❓] The command at ${filePath} is missing a required "data" or "execute" property.`,
